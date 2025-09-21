@@ -1,0 +1,56 @@
+body {
+    background-image: url('composicion-de-flores-de-primavera-hermosa-con-espacio-de-copia.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+#imagen-contenedor {
+    width: 320px;
+    height: 320px;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    border: 6px solid #fff;
+    animation: cambioColor 3s infinite alternate;
+    background: linear-gradient(135deg, #ffb6c1, #87cefa, #ffe066, #baffc9);
+    transition: box-shadow 0.3s;
+}
+
+#imagen-contenedor img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+@keyframes cambioColor {
+    0% {
+        border-color: #ffb6c1;
+        background: linear-gradient(135deg, #ffb6c1, #87cefa);
+    }
+    33% {
+        border-color: #87cefa;
+        background: linear-gradient(135deg, #87cefa, #ffe066);
+    }
+    66% {
+        border-color: #ffe066;
+        background: linear-gradient(135deg, #ffe066, #baffc9);
+    }
+    100% {
+        border-color: #baffc9;
+        background: linear-gradient(135deg, #baffc9, #ffb6c1);
+    }
+}
+
+H1 {
+    text-align: center;
+    font-family: 'Pacifico', cursive;
+    font-size: 4em;
+    color: #ff69b4;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    margin-top: 20px;
+}
